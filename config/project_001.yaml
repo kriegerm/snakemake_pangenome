@@ -1,0 +1,27 @@
+project:
+  name: "001"
+
+
+reference_genomes: #Used in download_reference_genomes
+  download_ref_genomes: "YES"
+  accession_list:
+    - "GCF_000191545.1"  
+    - "GCF_002706375.1"
+    - "GCF_000007465.2"
+
+SRA_download:
+  download_sra: "YES"
+  accession_list:
+    - "ERR570130"
+
+anvio_parameters:
+  run_anvio: "NO"
+  functional_homogeneity_index_threshold: 0.95
+
+prokka_roary_raxml_parameters:
+  run_prokka_roary_raxml_pipeline: "YES"
+
+clean_up_parameters:
+  remove_genome_assembly_intermediates: YES
+  remove_reference_genomes: NO
+  remove_anvio_databases: NO

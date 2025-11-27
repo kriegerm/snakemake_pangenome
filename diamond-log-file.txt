@@ -1,0 +1,29 @@
+# DATE: 24 Nov 25 16:13:23
+# CMD LINE: diamond makedb --in /var/folders/sh/bylv8p_n12b4lswcnwg84fxw0000gn/T/tmp_n7g5w7k/Ribosomal_L27A -d /Users/madelinekrieger/Documents/OSHU/Lactobacillus_tree/snakemake/.snakemake/conda/713376455d38d3d4a261ac0c4482a5fd_/lib/python3.10/site-packages/anvio/data/misc/SCG_TAXONOMY/GTDB/SCG_SEARCH_DATABASES/Ribosomal_L27A.dmnd -p 1
+diamond v2.1.12.166 (C) Max Planck Society for the Advancement of Science, Benjamin Buchfink, University of Tuebingen
+Documentation, support and updates available at http://www.diamondsearch.org
+Please cite: http://dx.doi.org/10.1038/s41592-021-01101-x Nature Methods (2021)
+
+#CPU threads: 1
+Scoring parameters: (Matrix=BLOSUM62 Lambda=0.267 K=0.041 Penalties=11/1)
+Database input file: /var/folders/sh/bylv8p_n12b4lswcnwg84fxw0000gn/T/tmp_n7g5w7k/Ribosomal_L27A
+Opening the database file...  [0.002s]
+Loading sequences...  [0.123s]
+Masking sequences...  [0.278s]
+Writing sequences...  [0.004s]
+Hashing sequences...  [0.002s]
+Loading sequences...  [0s]
+Writing trailer...  [0s]
+Closing the input file...  [0s]
+Closing the database file...  [0s]
+
+Database sequences  71299
+  Database letters  10267056
+     Database hash  64b52ba1b46631b2945e2f6cc4aa37f3
+        Total time  0.411000s
+[24 Nov 25 16:13:23] Command line .................................: diamond makedb --in
+                                                /var/folders/sh/bylv8p_n12b4lswcnwg84fxw0000gn/T/tmp_n7g5w7k/Ribosomal_L27A
+                                                -d
+                                                /Users/madelinekrieger/Documents/OSHU/Lactobacillus_tree/snakemake/.snakemake/conda/713376455d38d3d4a261ac0c4482a5fd_/lib/python3.10/site-packages/anvio/data/misc/SCG_TAXONOMY/GTDB/SCG_SEARCH_DATABASES/Ribosomal_L27A.dmnd
+                                                -p 1
+[24 Nov 25 16:13:23] Diamond search DB ............................: /Users/madelinekrieger/Documents/OSHU/Lactobacillus_tree/snakemake/.snakemake/conda/713376455d38d3d4a261ac0c4482a5fd_/lib/python3.10/site-packages/anvio/data/misc/SCG_TAXONOMY/GTDB/SCG_SEARCH_DATABASES/Ribosomal_L27A.dmnd.dmnd

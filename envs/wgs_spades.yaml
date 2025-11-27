@@ -1,0 +1,36 @@
+name: wgs_spades
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  - python=3.11
+
+  # NCBI datasets CLI  ✅ THIS IS THE FIX
+  - ncbi-datasets-cli
+
+  # SRA tools
+  - sra-tools>=3.0.0
+
+  # QC / trimming / assembly
+  - fastqc
+  - fastp
+  - spades
+
+  # Mapping / BAM handling
+  - bwa
+  - samtools
+
+  # Convenience
+  - jq
+  - yq
+  - curl
+
+
+  # Polishing
+  - pilon
+  - openjdk
+
+  # Misc
+  - seqkit

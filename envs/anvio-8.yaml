@@ -1,0 +1,49 @@
+name: anvio-8
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+dependencies:
+  - python=3.10
+  - sqlite=3.46
+
+  # Core anvi'o dependencies
+  - prodigal
+  - idba
+  - mcl
+  - muscle=3.8.1551
+  - famsa
+  - hmmer
+  - diamond
+  - blast
+  - megahit
+  - spades
+  - bowtie2
+  - bwa
+  - graphviz
+  - samtools>=1.9
+  - trimal
+  - iqtree
+  - trnascan-se
+  - fasttree
+  - vmatch
+  - meme
+  - ghostscript
+  - nodejs=20.12.2
+
+  # R support
+  - r-base
+  - r-tidyverse
+  - r-optparse
+  - r-stringi
+  - r-magrittr
+  - bioconductor-qvalue
+
+  # Optional (can remove if this causes problems)
+  - fastani
+
+  # IMPORTANT: install anvio v8 from GitHub, not PyPI
+  - pip
+  - pip:
+      - https://github.com/merenlab/anvio/releases/download/v8/anvio-8.tar.gz

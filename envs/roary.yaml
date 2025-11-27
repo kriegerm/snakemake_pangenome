@@ -1,0 +1,13 @@
+name: roary
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - roary
+  - mafft
+  - prank
+  - blast
+  - mcl
+  - parallel
+  - python=3.11
